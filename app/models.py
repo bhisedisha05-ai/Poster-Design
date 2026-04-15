@@ -24,6 +24,7 @@ class Order(Base):
     customer_name = Column(String(100), nullable=False)   # Naam zaroori hai
     phone = Column(String(20), nullable=False)             # Phone zaroori hai
     email = Column(String(100), nullable=False)            # Email zaroori hai
+    address = Column(String(100),nullable=False)           #address zaroori hai 
 
     # Poster ki details
     poster_reason = Column(String(500), nullable=False)   # Kisliye chahiye poster

@@ -3,7 +3,6 @@
 # Request aur Response data ka format define karta hai
 # Pydantic use karta hai - automatic validation hoti hai
 # ==============================
-
 from pydantic import BaseModel, EmailStr
 from typing import Optional
 from datetime import datetime
